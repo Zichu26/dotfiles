@@ -12,12 +12,6 @@ $character
 truncation_length = 3
 truncation_symbol = ".../"
 
-[directory.substitutions]
-'Documents' = '󰈙'
-'Downloads' = ' '
-'Music' = ' '
-'Pictures' = ' '
-
 [git_branch]
 style = 'fg:green'
 symbol = ' '
